@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order zero and one the empty half has zero induced edges and satisfies the bound.",
+      "clause": "source-claim",
+      "conclusion": "Natural division computes the floor. Multiplying the induced edge count by fifty gives the stated coefficient without rounding it.",
+      "definitions": "Three-clique exclusion is equivalent to triangle-freeness. A sparse half is a finite subset whose induced graph has the prescribed size and edge cap.",
+      "dependencies": "The definition uses Mathlib simple graph cliques and the edge set of the induced subgraph.",
+      "hypotheses": "The graph is assumed triangle-free. No minimum degree or connectedness assumption enters the target.",
+      "nonvacuity": "Edgeless graphs of all orders and balanced pentagon blow-ups are instances with the hypothesis.",
+      "quantifiers": "All finite orders and all simple graphs on each order are quantified.",
+      "scope_and_credit": "The source attributes the general question to Erdős. The theorem in this paper adds a degree hypothesis and settles only that restricted case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e75d63e62b0ba1538a23d5acab202fd27138f4e28f8eeddcebbc5c6afeb23cad",
+  "repository": "lean4human/L4H-20261212-210252-2F5D-ErdosSparseHalfConjecture",
+  "reviewer_operation": "site-review-T8qBAMAMMrwK-zTaBacDmVtjrXOsIvli4XOHHc6Jr6E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. Natural division computes the floor. Multiplying the induced edge count by fifty gives the stated coefficient without rounding it. The source attributes the general question to Erdős. The theorem in this paper adds a degree hypothesis and settles only that restricted case. The source location is Section 1, page 1, Erdős sparse half conjecture. The graph is assumed triangle-free. No minimum degree or connectedness assumption enters the target.",
+  "source_digest": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4",
+  "target_id": "proposition"
+}

@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "whether every triangle-free graph contains a sparse half",
+      "id": "source-claim",
+      "lean_fragment": "∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree 3 → HasSparseHalf G",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6c2d8d01cdb25887831533feb53007c61ba81194",
+  "reading": {
+    "en": {
+      "contribution": "The full problem has no minimum-degree hypothesis. The known Andrásfai and minimum-degree cases cover restricted graph classes.",
+      "credit": "César Bispo, Walner Mendonça and Guilherme Oliveira Mota, Sparse halves above one third, December 2026 preprint.",
+      "motivation": "The full problem has no minimum-degree hypothesis. The known Andrásfai and minimum-degree cases cover restricted graph classes.",
+      "statement": "Every finite triangle-free simple graph on $n$ vertices has a set of $\\lfloor n/2\\rfloor$ vertices inducing at most $n^2/50$ edges.",
+      "title": "Erdős's sparse half conjecture"
+    },
+    "zh": {
+      "contribution": "形式化厄多斯的稀疏半集猜想的完整陈述。",
+      "credit": "来源为所列固定版本。",
+      "motivation": "核验厄多斯的稀疏半集猜想。",
+      "statement": "任意有 $n$ 个顶点的有限无三角形简单图都有一个包含 $\\lfloor n/2\\rfloor$ 个顶点的集合，其诱导边数至多为 $n^2/50$。",
+      "title": "厄多斯的稀疏半集猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-210252-2F5D-ErdosSparseHalfConjecture",
+  "review_scope": {
+    "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+    "correspondence": {
+      "conclusion": "Every finite triangle-free simple graph on $n$ vertices has a set of $\\lfloor n/2\\rfloor$ vertices inducing at most $n^2/50$ edges.",
+      "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+      "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected.",
+      "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+      "reviewer": "site-review-T8qBAMAMMrwK-zTaBacDmVtjrXOsIvli4XOHHc6Jr6E",
+      "scope": "The full problem has no minimum-degree hypothesis. The known Andrásfai and minimum-degree cases cover restricted graph classes.",
+      "source_statement": "Read the quoted clause in Section 1, page 1, Erdős sparse half conjecture of the fixed edition."
+    },
+    "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+    "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected.",
+    "nonvacuity": "An edgeless graph on two vertices is triangle-free and admits a one-vertex sparse half.",
+    "preparer": "site-publication-6c2d8d01cdb25887831533feb53007c61ba81194",
+    "reviewer": "site-review-T8qBAMAMMrwK-zTaBacDmVtjrXOsIvli4XOHHc6Jr6E",
+    "source_sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4",
+    "target_digest": "2deb039bf5e4948c4c75ecb1f0ff2d32cc6bb69c334e4537bc435a87a68c35ae"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős"
+    ],
+    "locator": "Section 1, page 1, Erdős sparse half conjecture",
+    "path": "README.md",
+    "prior_credit": "Paul Erdős posed the conjecture. The authors state it in the introduction.",
+    "revision": "6c2d8d01cdb25887831533feb53007c61ba81194",
+    "sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4"
+  },
+  "source_digest": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4",
+  "sources": {
+    "README.md": {
+      "sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef HasSparseHalf {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  ∃ S : Finset (Fin n), S.card = n / 2 ∧\n    50 * (G.induce (↑S : Set (Fin n))).edgeSet.ncard ≤ n ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree 3 → HasSparseHalf G\n",
+    "state": "preparing",
+    "target_digest": "2deb039bf5e4948c4c75ecb1f0ff2d32cc6bb69c334e4537bc435a87a68c35ae"
+  },
+  "target_id": "proposition"
+}
