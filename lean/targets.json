@@ -24,6 +24,30 @@
           "value": "使厄多斯的稀疏半集猜想成为可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+        "correspondence": {
+          "conclusion": "Every finite triangle-free simple graph on $n$ vertices has a set of $\\lfloor n/2\\rfloor$ vertices inducing at most $n^2/50$ edges.",
+          "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+          "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected.",
+          "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+          "reviewer": "site-review-T8qBAMAMMrwK-zTaBacDmVtjrXOsIvli4XOHHc6Jr6E",
+          "scope": "The full problem has no minimum-degree hypothesis. The known Andrásfai and minimum-degree cases cover restricted graph classes.",
+          "source_statement": "Read the quoted clause in Section 1, page 1, Erdős sparse half conjecture of the fixed edition."
+        },
+        "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+        "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected.",
+        "evidence": {
+          "audit_sha256": "afa88758f97586baa63dabf6af1a43cd7fb6d0889bf0e917bf1d504bddeb284c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e75d63e62b0ba1538a23d5acab202fd27138f4e28f8eeddcebbc5c6afeb23cad"
+        },
+        "nonvacuity": "An edgeless graph on two vertices is triangle-free and admits a one-vertex sparse half.",
+        "preparer": "site-publication-6c2d8d01cdb25887831533feb53007c61ba81194",
+        "reviewer": "site-review-T8qBAMAMMrwK-zTaBacDmVtjrXOsIvli4XOHHc6Jr6E",
+        "source_sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4",
+        "target_digest": "2deb039bf5e4948c4c75ecb1f0ff2d32cc6bb69c334e4537bc435a87a68c35ae"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "6c2d8d01cdb25887831533feb53007c61ba81194",
         "sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2deb039bf5e4948c4c75ecb1f0ff2d32cc6bb69c334e4537bc435a87a68c35ae"
     }
   }
