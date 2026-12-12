@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F5D-ErdosSparseHalfConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Every finite triangle-free simple graph on $n$ vertices has a set of $\\lfloor n/2\\rfloor$ vertices inducing at most $n^2/50$ edges.",
+          "title": "Erdős's sparse half conjecture",
+          "value": "The full problem has no minimum-degree hypothesis. The known Andrásfai and minimum-degree cases cover restricted graph classes."
+        },
+        "zh": {
+          "statement": "任意有 $n$ 个顶点的有限无三角形简单图都有一个包含 $\\lfloor n/2\\rfloor$ 个顶点的集合，其诱导边数至多为 $n^2/50$。",
+          "title": "厄多斯的稀疏半集猜想",
+          "value": "使厄多斯的稀疏半集猜想成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, page 1, Erdős sparse half conjecture",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős posed the conjecture. The authors state it in the introduction.",
+        "revision": "6c2d8d01cdb25887831533feb53007c61ba81194",
+        "sha256": "9fee7e7ebf6d9a4a0859239faa942b0862dec7a52c61a220e1e50f4b8b8a06c4"
+      },
+      "state": "preparing",
+      "target_digest": "2deb039bf5e4948c4c75ecb1f0ff2d32cc6bb69c334e4537bc435a87a68c35ae"
+    }
+  }
 }
